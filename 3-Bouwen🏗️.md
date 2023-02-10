@@ -9,3 +9,6 @@ Door dat ik hierboven overflow scroll heb gedaan heb ik een niet meer zo mooie s
 ![image](https://user-images.githubusercontent.com/112861160/218072292-6fa3bdca-a0b1-4f57-af44-f7775e9ff023.png)
 
 Veel content heb ik vervangen voor de gegeven uit de api. Ik heb een voorbeeld na gemaakt om het werkend te krijgen, Ik vind het nog te nieuwe om het te begrijpen. Ik zie wel de voordelen van een api en node. node om bijvoorbeeld 1 footer te maken en die dan in te laden in alle pagina's of een api om de eigenaar van een webshop zijn eigen webshop te kunnen onderhouden. Dit is heel handig en ik wil hier meer in leren en beter in worden.
+
+## voor de toegankelijkheid
+Mijn website werk rondom een `hover`, dit werkt niet op telefoon. Om dit probleem op te lozen leek het mij handig om voor de mobile de `hover` te vervangen voor een `onklick toggle`. Ik heb een video gevonden die vertelt hoe je het verschil kan maken tussen de hover en none hover aparaten. hierdoor kan ik mijn styling voor hover op apparaten zeten die het hebben en een andere manier voor apparaten die het niet hebben. Het leek mij handig om een `onklick toggle` te gebruiken. Dan kan het het aan en uit klicken, maar dat werkte niet. Het werkte wel als ik het testen op mijn computer maar op mijn telefoon werkte het niet. zo heb ik het idee niet gebruikt en toch een hover gebruikt.
