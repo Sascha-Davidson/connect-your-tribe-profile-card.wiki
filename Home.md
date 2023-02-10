@@ -1,1 +1,1 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+Voor dit project hebben wij gebruik gemaakt van note en api. 
