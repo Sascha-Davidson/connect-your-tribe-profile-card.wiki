@@ -12,3 +12,7 @@ Veel content heb ik vervangen voor de gegeven uit de api. Ik heb een voorbeeld n
 
 ## voor de toegankelijkheid
 Mijn website werk rondom een `hover`, dit werkt niet op telefoon. Om dit probleem op te lozen leek het mij handig om voor de mobile de `hover` te vervangen voor een `onklick toggle`. Ik heb een video gevonden die vertelt hoe je het verschil kan maken tussen de hover en none hover aparaten. hierdoor kan ik mijn styling voor hover op apparaten zeten die het hebben en een andere manier voor apparaten die het niet hebben. Het leek mij handig om een `onklick toggle` te gebruiken. Dan kan het het aan en uit klicken, maar dat werkte niet. Het werkte wel als ik het testen op mijn computer maar op mijn telefoon werkte het niet. zo heb ik het idee niet gebruikt en toch een hover gebruikt.
+
+![image](https://user-images.githubusercontent.com/112861160/218086386-a1a538ac-e787-407b-bc09-a29e92b41459.png)
+
+![image](https://user-images.githubusercontent.com/112861160/218086275-7b14fde0-fbd5-4149-aee0-f48793ee1ad1.png)
