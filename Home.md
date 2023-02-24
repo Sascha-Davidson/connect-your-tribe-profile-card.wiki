@@ -1,4 +1,4 @@
-Voor dit project hebben wij gebruik gemaakt van note en api. 
+Voor dit project hebben wij gebruik gemaakt van node en api. 
 
    [Analyseren🔍](https://github.com/Sascha-davidson/connect-your-tribe-profile-card/wiki/1-Analyseren%F0%9F%94%8D)
    [Ontwerpen 🎨](https://github.com/Sascha-davidson/connect-your-tribe-profile-card/wiki/2-Ontwerpen-%F0%9F%8E%A8)
